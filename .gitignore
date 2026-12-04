@@ -1,0 +1,34 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python & virtual environments
+.venv
+.venv.nosync/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Cloned repositories & isolated task environments
+workspace/repositories/
+workspace/envs/
+workspace/envs.nosync/
+workspace/temp/
+workspace.nosync/repositories/
+workspace.nosync/envs/
+workspace.nosync/temp/
+
+# Logs
+logs/*.log
+logs/*.jsonl
+
+# OS files
+.DS_Store
+Thumbs.db

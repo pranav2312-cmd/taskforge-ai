@@ -1,0 +1,43 @@
+project:
+  name: "TaskForge AI"
+  version: "0.1.0"
+  phase: 2
+
+repository:
+  name: "pallets/click"
+  url: "https://github.com/pallets/click.git"
+  local_path: "workspace/repositories/click"
+  venv_path: "workspace/envs/click"
+  # Leave target_ref as a verified stable release tag or 40-char commit SHA.
+  # Phase 1 resolves and records the exact 40-character SHA in metadata.
+  target_ref: "8.5.1"
+  base_commit_sha: "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+  language: "python"
+  test_runner: "pytest"
+  test_args:
+    - "-q"
+    - "-p"
+    - "no:cacheprovider"
+
+paths:
+  workspace: "workspace"
+  analysis: "workspace/analysis"
+  generated_tasks: "generated_tasks"
+  reports: "reports"
+  logs: "logs"
+  prompts: "prompts"
+
+ai:
+  # Credentials must be supplied via environment variables (.env) before Phase 3.
+  provider: null
+  models:
+    feature_generation: null
+    implementation: null
+    test_generation: null
+    quality_review: null
+  timeout_seconds: 120
+  max_retries: 3
+
+logging:
+  level: "INFO"
+  file_name: "taskforge.log"

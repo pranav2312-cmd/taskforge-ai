@@ -1,0 +1,158 @@
+{
+  "repo_name": "pallets/click",
+  "base_commit_sha": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "analyzed_at": "2026-12-03T17:10:47.723670+00:00",
+  "dependencies": {
+    "requires_python": ">=3.10",
+    "build_backend": "flit_core.buildapi",
+    "runtime_dependencies": [],
+    "dependency_groups": {
+      "dev": [
+        "ruff",
+        "tox",
+        "tox-uv"
+      ],
+      "docs": [
+        "myst-parser",
+        "pallets-sphinx-themes",
+        "sphinx",
+        "sphinx-tabs",
+        "sphinxcontrib-log-cabinet"
+      ],
+      "docs-auto": [
+        "sphinx-autobuild"
+      ],
+      "gha-update": [
+        "gha-update ; python_full_version >= '3.12'"
+      ],
+      "pre-commit": [
+        "pre-commit",
+        "pre-commit-uv"
+      ],
+      "tests": [
+        "pytest"
+      ],
+      "tests-random": [
+        "pytest",
+        "pytest-randomly",
+        "pytest-xdist"
+      ],
+      "typing": [
+        "mypy",
+        "pyright",
+        "pytest"
+      ]
+    },
+    "optional_dependencies": {},
+    "third_party_imports_detected": [],
+    "stdlib_imports_detected": [
+      "__future__",
+      "abc",
+      "codecs",
+      "collections",
+      "contextlib",
+      "ctypes",
+      "datetime",
+      "enum",
+      "errno",
+      "functools",
+      "gettext",
+      "inspect",
+      "io",
+      "itertools",
+      "math",
+      "msvcrt",
+      "os",
+      "pathlib",
+      "pdb",
+      "re",
+      "shlex",
+      "stat",
+      "sys",
+      "tempfile",
+      "textwrap",
+      "threading",
+      "time",
+      "types",
+      "typing",
+      "uuid",
+      "weakref"
+    ],
+    "internal_import_graph": {
+      "click": [
+        ".core",
+        ".decorators",
+        ".exceptions",
+        ".formatting",
+        ".globals",
+        ".termui",
+        ".types",
+        ".utils"
+      ],
+      "click._termui_impl": [
+        "._compat",
+        ".exceptions",
+        ".utils"
+      ],
+      "click._textwrap": [
+        "._compat"
+      ],
+      "click._winconsole": [
+        "._compat"
+      ],
+      "click.core": [
+        ".",
+        "._utils",
+        ".exceptions",
+        ".formatting",
+        ".globals",
+        ".parser",
+        ".termui",
+        ".utils"
+      ],
+      "click.decorators": [
+        ".core",
+        ".globals",
+        ".utils"
+      ],
+      "click.exceptions": [
+        "._compat",
+        ".globals",
+        ".utils"
+      ],
+      "click.formatting": [
+        "._compat",
+        ".parser"
+      ],
+      "click.parser": [
+        "._utils",
+        ".exceptions"
+      ],
+      "click.shell_completion": [
+        ".core",
+        ".utils"
+      ],
+      "click.termui": [
+        ".",
+        "._compat",
+        ".exceptions",
+        ".globals",
+        ".types",
+        ".utils"
+      ],
+      "click.testing": [
+        ".",
+        "._compat"
+      ],
+      "click.types": [
+        "._compat",
+        ".exceptions",
+        ".utils"
+      ],
+      "click.utils": [
+        "._compat",
+        ".globals"
+      ]
+    }
+  }
+}

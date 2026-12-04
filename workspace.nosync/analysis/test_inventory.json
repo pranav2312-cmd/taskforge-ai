@@ -1,0 +1,2360 @@
+{
+  "repo_name": "pallets/click",
+  "base_commit_sha": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "analyzed_at": "2026-12-03T17:10:47.723670+00:00",
+  "test_suite": {
+    "total_test_files": 59,
+    "total_test_functions": 575,
+    "total_test_classes": 3,
+    "total_fixtures": 11,
+    "pytest_testpaths": [
+      "tests"
+    ],
+    "pytest_addopts": "-m 'not stress'",
+    "pytest_markers": [
+      "stress: high-iteration stress tests for race conditions (deselect with '-m \"not stress\"')"
+    ],
+    "module_to_test_files": {
+      "click": [
+        "tests/test_abort_interrupt.py",
+        "tests/test_arguments.py",
+        "tests/test_basic.py",
+        "tests/test_chain.py",
+        "tests/test_command_decorators.py",
+        "tests/test_commands.py",
+        "tests/test_compat.py",
+        "tests/test_context.py",
+        "tests/test_custom_classes.py",
+        "tests/test_defaults.py",
+        "tests/test_deprecations.py",
+        "tests/test_exceptions/test_FileError.py",
+        "tests/test_formatting.py",
+        "tests/test_normalization.py",
+        "tests/test_options.py",
+        "tests/test_parser.py",
+        "tests/test_stream_lifecycle.py",
+        "tests/test_termui.py",
+        "tests/test_testing.py",
+        "tests/test_types/test_Choice.py",
+        "tests/test_types/test_File.py",
+        "tests/test_types/test_FloatRange.py",
+        "tests/test_types/test_FuncParamType.py",
+        "tests/test_types/test_IntRange.py",
+        "tests/test_types/test_ParamType.py",
+        "tests/test_types/test_Path.py",
+        "tests/test_types/test_convert_type.py",
+        "tests/test_utils/test_KeepOpenFile.py",
+        "tests/test_utils/test_LazyFile.py",
+        "tests/test_utils/test__detect_program_name.py",
+        "tests/test_utils/test__expand_args.py",
+        "tests/test_utils/test_confirm.py",
+        "tests/test_utils/test_echo_via_pager.py",
+        "tests/test_utils/test_format_filename.py",
+        "tests/test_utils/test_make_default_short_help.py",
+        "tests/test_utils/test_open_file.py",
+        "tests/test_utils/test_prompt.py",
+        "tests/test_utils/test_sentinel.py",
+        "tests/test_utils/test_style.py",
+        "tests/typing/typing_aliased_group.py",
+        "tests/typing/typing_confirmation_option.py",
+        "tests/typing/typing_edit.py",
+        "tests/typing/typing_group_kw_options.py",
+        "tests/typing/typing_help_option.py",
+        "tests/typing/typing_options.py",
+        "tests/typing/typing_password_option.py",
+        "tests/typing/typing_path.py",
+        "tests/typing/typing_progressbar.py",
+        "tests/typing/typing_prompt.py",
+        "tests/typing/typing_simple_example.py",
+        "tests/typing/typing_version_option.py"
+      ],
+      "click._compat": [
+        "tests/test_compat.py",
+        "tests/test_formatting.py",
+        "tests/test_imports.py",
+        "tests/test_termui.py",
+        "tests/test_utils/test_echo.py",
+        "tests/test_utils/test_echo_via_pager.py",
+        "tests/test_utils/test_open_file.py",
+        "tests/test_utils/test_prompt.py"
+      ],
+      "click._termui_impl": [
+        "tests/test_termui.py",
+        "tests/test_utils/test_echo.py",
+        "tests/typing/typing_progressbar.py"
+      ],
+      "click._textwrap": [
+        "tests/test_compat.py"
+      ],
+      "click._utils": [
+        "tests/test_arguments.py",
+        "tests/test_basic.py",
+        "tests/test_defaults.py",
+        "tests/test_options.py",
+        "tests/test_termui.py",
+        "tests/test_utils/test_sentinel.py"
+      ],
+      "click.core": [
+        "tests/test_arguments.py",
+        "tests/test_basic.py",
+        "tests/test_command_decorators.py",
+        "tests/test_commands.py",
+        "tests/test_context.py",
+        "tests/test_custom_classes.py",
+        "tests/test_defaults.py",
+        "tests/test_deprecations.py",
+        "tests/test_formatting.py",
+        "tests/test_info_dict.py",
+        "tests/test_options.py",
+        "tests/test_parser.py",
+        "tests/test_shell_completion.py",
+        "tests/test_types/test_Path.py",
+        "tests/test_utils/test_confirm.py",
+        "tests/test_utils/test_sentinel.py",
+        "tests/typing/typing_aliased_group.py",
+        "tests/typing/typing_confirmation_option.py",
+        "tests/typing/typing_group_kw_options.py",
+        "tests/typing/typing_help_option.py",
+        "tests/typing/typing_options.py",
+        "tests/typing/typing_password_option.py",
+        "tests/typing/typing_prompt.py",
+        "tests/typing/typing_simple_example.py",
+        "tests/typing/typing_version_option.py"
+      ],
+      "click.decorators": [
+        "tests/test_abort_interrupt.py",
+        "tests/test_arguments.py",
+        "tests/test_basic.py",
+        "tests/test_chain.py",
+        "tests/test_command_decorators.py",
+        "tests/test_commands.py",
+        "tests/test_context.py",
+        "tests/test_custom_classes.py",
+        "tests/test_defaults.py",
+        "tests/test_formatting.py",
+        "tests/test_info_dict.py",
+        "tests/test_normalization.py",
+        "tests/test_options.py",
+        "tests/test_shell_completion.py",
+        "tests/test_stream_lifecycle.py",
+        "tests/test_termui.py",
+        "tests/test_testing.py",
+        "tests/test_utils/test_confirm.py",
+        "tests/test_utils/test_echo.py",
+        "tests/test_utils/test_open_file.py",
+        "tests/test_utils/test_prompt.py",
+        "tests/typing/typing_aliased_group.py",
+        "tests/typing/typing_confirmation_option.py",
+        "tests/typing/typing_group_kw_options.py",
+        "tests/typing/typing_help_option.py",
+        "tests/typing/typing_options.py",
+        "tests/typing/typing_password_option.py",
+        "tests/typing/typing_simple_example.py",
+        "tests/typing/typing_version_option.py"
+      ],
+      "click.exceptions": [
+        "tests/test_abort_interrupt.py",
+        "tests/test_arguments.py",
+        "tests/test_exceptions/__init__.py",
+        "tests/test_exceptions/test_FileError.py",
+        "tests/test_options.py",
+        "tests/test_termui.py",
+        "tests/test_testing.py",
+        "tests/test_types/test_File.py",
+        "tests/test_types/test_FloatRange.py",
+        "tests/test_types/test_FuncParamType.py",
+        "tests/test_types/test_IntRange.py",
+        "tests/test_types/test_Path.py",
+        "tests/test_types/test_convert_type.py",
+        "tests/test_utils/test_prompt.py",
+        "tests/test_utils/test_style.py"
+      ],
+      "click.formatting": [
+        "tests/test_custom_classes.py",
+        "tests/test_formatting.py"
+      ],
+      "click.globals": [
+        "tests/test_chain.py",
+        "tests/test_context.py",
+        "tests/test_defaults.py"
+      ],
+      "click.parser": [
+        "tests/test_deprecations.py",
+        "tests/test_parser.py"
+      ],
+      "click.shell_completion": [
+        "tests/test_deprecations.py",
+        "tests/test_parser.py",
+        "tests/test_shell_completion.py"
+      ],
+      "click.termui": [
+        "tests/test_custom_classes.py",
+        "tests/test_options.py",
+        "tests/test_termui.py",
+        "tests/test_testing.py",
+        "tests/test_utils/test_confirm.py",
+        "tests/test_utils/test_echo.py",
+        "tests/test_utils/test_echo_via_pager.py",
+        "tests/test_utils/test_prompt.py",
+        "tests/test_utils/test_style.py",
+        "tests/typing/typing_edit.py",
+        "tests/typing/typing_path.py",
+        "tests/typing/typing_progressbar.py",
+        "tests/typing/typing_prompt.py"
+      ],
+      "click.testing": [
+        "tests/conftest.py",
+        "tests/test_options.py",
+        "tests/test_stream_lifecycle.py",
+        "tests/test_testing.py"
+      ],
+      "click.types": [
+        "tests/test_arguments.py",
+        "tests/test_basic.py",
+        "tests/test_chain.py",
+        "tests/test_commands.py",
+        "tests/test_defaults.py",
+        "tests/test_formatting.py",
+        "tests/test_info_dict.py",
+        "tests/test_normalization.py",
+        "tests/test_options.py",
+        "tests/test_shell_completion.py",
+        "tests/test_termui.py",
+        "tests/test_testing.py",
+        "tests/test_types/__init__.py",
+        "tests/test_types/test_Choice.py",
+        "tests/test_types/test_File.py",
+        "tests/test_types/test_FloatRange.py",
+        "tests/test_types/test_FuncParamType.py",
+        "tests/test_types/test_IntRange.py",
+        "tests/test_types/test_ParamType.py",
+        "tests/test_types/test_Path.py",
+        "tests/test_types/test_convert_type.py",
+        "tests/test_utils/test_open_file.py",
+        "tests/test_utils/test_prompt.py",
+        "tests/typing/typing_path.py",
+        "tests/typing/typing_prompt.py"
+      ],
+      "click.utils": [
+        "tests/test_abort_interrupt.py",
+        "tests/test_arguments.py",
+        "tests/test_basic.py",
+        "tests/test_chain.py",
+        "tests/test_command_decorators.py",
+        "tests/test_commands.py",
+        "tests/test_context.py",
+        "tests/test_defaults.py",
+        "tests/test_deprecations.py",
+        "tests/test_formatting.py",
+        "tests/test_normalization.py",
+        "tests/test_options.py",
+        "tests/test_stream_lifecycle.py",
+        "tests/test_termui.py",
+        "tests/test_testing.py",
+        "tests/test_utils/__init__.py",
+        "tests/test_utils/test_KeepOpenFile.py",
+        "tests/test_utils/test_LazyFile.py",
+        "tests/test_utils/test__detect_program_name.py",
+        "tests/test_utils/test__expand_args.py",
+        "tests/test_utils/test_confirm.py",
+        "tests/test_utils/test_echo.py",
+        "tests/test_utils/test_echo_via_pager.py",
+        "tests/test_utils/test_format_filename.py",
+        "tests/test_utils/test_make_default_short_help.py",
+        "tests/test_utils/test_open_file.py",
+        "tests/test_utils/test_prompt.py",
+        "tests/test_utils/test_sentinel.py",
+        "tests/test_utils/test_style.py",
+        "tests/typing/typing_confirmation_option.py",
+        "tests/typing/typing_help_option.py",
+        "tests/typing/typing_options.py",
+        "tests/typing/typing_password_option.py",
+        "tests/typing/typing_simple_example.py",
+        "tests/typing/typing_version_option.py"
+      ]
+    },
+    "test_files": [
+      {
+        "file_path": "tests/conftest.py",
+        "loc": 8,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [
+          "runner"
+        ],
+        "markers_used": [],
+        "referenced_modules": [
+          "click.testing"
+        ],
+        "referenced_symbols": [
+          "CliRunner"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_abort_interrupt.py",
+        "loc": 175,
+        "test_functions": [
+          "test_interrupt_while_exiting_after_success",
+          "test_interrupt_while_reporting_abort",
+          "test_interrupt_while_reporting_error",
+          "test_late_interrupt_with_disabled_standalone_mode"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.decorators",
+          "click.exceptions",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Abort",
+          "ClickException",
+          "command",
+          "core",
+          "echo",
+          "option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_arguments.py",
+        "loc": 832,
+        "test_functions": [
+          "test_argument_custom_class_can_override_type_cast_value_and_never_sees_unset",
+          "test_argument_get_help_record_never_none",
+          "test_argument_help",
+          "test_argument_help_deprecated_without_help_lists_all",
+          "test_argument_help_empty_string_lists_all",
+          "test_argument_help_lists_undocumented_arguments",
+          "test_argument_help_optional_metavar",
+          "test_argument_help_options_only_no_arguments_section",
+          "test_argument_help_undocumented_arguments_only_no_section",
+          "test_argument_metavar_marks_optional",
+          "test_bad_defaults_for_nargs",
+          "test_bytes_args",
+          "test_deprecated_empty_help_no_leading_space",
+          "test_deprecated_required",
+          "test_deprecated_usage",
+          "test_deprecated_usage_help_record",
+          "test_deprecated_usage_help_record_without_help",
+          "test_deprecated_warning",
+          "test_duplicate_names_warning",
+          "test_eat_options",
+          "test_empty_nargs",
+          "test_file_args",
+          "test_file_atomics",
+          "test_good_defaults_for_nargs",
+          "test_implicit_non_required",
+          "test_missing_arg",
+          "test_multiple_not_allowed",
+          "test_multiple_param_decls_not_allowed",
+          "test_nargs_envvar",
+          "test_nargs_envvar_only_if_values_empty",
+          "test_nargs_err",
+          "test_nargs_mismatch_with_tuple_type",
+          "test_nargs_specified_plus_star_ordering",
+          "test_nargs_star",
+          "test_nargs_star_ordering",
+          "test_nargs_tup",
+          "test_nargs_tup_composite",
+          "test_nested_subcommand_help",
+          "test_path_allow_dash",
+          "test_required_argument",
+          "test_stdout_default",
+          "test_subcommand_help",
+          "test_when_argument_decorator_is_used_multiple_times_cls_is_preserved"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._utils",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Argument",
+          "BadParameter",
+          "Choice",
+          "Command",
+          "Context",
+          "File",
+          "INT",
+          "MissingParameter",
+          "Path",
+          "Tuple",
+          "UNSET",
+          "argument",
+          "command",
+          "echo",
+          "group",
+          "option",
+          "pass_context",
+          "pass_obj"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_basic.py",
+        "loc": 978,
+        "test_functions": [
+          "test_basic_functionality",
+          "test_basic_group",
+          "test_boolean_conversion",
+          "test_boolean_flag",
+          "test_boolean_switch",
+          "test_cast_multi_default",
+          "test_choice_argument",
+          "test_choice_argument_custom_type",
+          "test_choice_argument_enum",
+          "test_choice_argument_none",
+          "test_choice_argument_optional_metavar",
+          "test_choice_option",
+          "test_custom_version_option",
+          "test_custom_version_option_receives_context",
+          "test_datetime_argument_optional_metavar",
+          "test_datetime_option_custom",
+          "test_datetime_option_default",
+          "test_evaluation_order",
+          "test_file_lazy_mode",
+          "test_file_option",
+          "test_flag_value_dual_options",
+          "test_float_option",
+          "test_group_commands_dict",
+          "test_group_from_list",
+          "test_help_invalid_default",
+          "test_hidden_command",
+          "test_hidden_group",
+          "test_hidden_option",
+          "test_int_option",
+          "test_option_reusing_help_flag",
+          "test_param_named_help",
+          "test_param_squatting_help_option_name",
+          "test_path_option",
+          "test_repr",
+          "test_required_option",
+          "test_return_values",
+          "test_string_option",
+          "test_summary_line",
+          "test_uuid_option",
+          "test_version_option_ambiguous_import_name_errors",
+          "test_version_option_resolves_import_name_to_distribution",
+          "test_version_option_unknown_package_errors"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._utils",
+          "click.core",
+          "click.decorators",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Argument",
+          "Choice",
+          "Command",
+          "Context",
+          "DateTime",
+          "File",
+          "Group",
+          "Option",
+          "Path",
+          "UNSET",
+          "UUID",
+          "argument",
+          "command",
+          "custom_version_option",
+          "echo",
+          "group",
+          "option",
+          "version_option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_chain.py",
+        "loc": 245,
+        "test_functions": [
+          "test_args_and_chain",
+          "test_basic_chaining",
+          "test_chaining_help",
+          "test_chaining_with_arguments",
+          "test_chaining_with_options",
+          "test_group_arg_behavior",
+          "test_group_chaining",
+          "test_no_command_result_callback",
+          "test_pipeline"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize",
+          "xfail"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.decorators",
+          "click.globals",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "File",
+          "argument",
+          "echo",
+          "get_current_context",
+          "group",
+          "option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_command_decorators.py",
+        "loc": 92,
+        "test_functions": [
+          "test_command_no_parens",
+          "test_custom_command_no_parens",
+          "test_generate_name",
+          "test_group_no_parens",
+          "test_params_argument"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Argument",
+          "Command",
+          "Group",
+          "argument",
+          "command",
+          "echo",
+          "group"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_commands.py",
+        "loc": 715,
+        "test_functions": [
+          "test_abort_exceptions_with_disabled_standalone_mode",
+          "test_aliased_command_canonical_name",
+          "test_auto_shorthelp",
+          "test_callback",
+          "test_command_no_args_is_help",
+          "test_command_parse_args_collects_option_prefixes",
+          "test_custom_parser",
+          "test_default_maps",
+          "test_deprecated_empty_help_no_leading_space",
+          "test_deprecated_help_text_is_not_translated",
+          "test_deprecated_in_help_messages",
+          "test_deprecated_in_invocation",
+          "test_forwarded_params_consistency",
+          "test_get_help_option_names",
+          "test_group_add_command_name",
+          "test_group_invoke_collects_used_option_prefixes",
+          "test_group_parse_args_collects_base_option_prefixes",
+          "test_group_with_args",
+          "test_help_param_priority",
+          "test_invoked_subcommand",
+          "test_iter_params_for_processing",
+          "test_object_propagation",
+          "test_other_command_forward",
+          "test_other_command_invoke",
+          "test_other_command_invoke_with_defaults",
+          "test_subcommand_metavar_marks_optional",
+          "test_suggest_possible_commands",
+          "test_unknown_command",
+          "test_unprocessed_options"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "BOOL",
+          "Choice",
+          "Command",
+          "Context",
+          "FLOAT",
+          "Group",
+          "INT",
+          "Option",
+          "Path",
+          "STRING",
+          "UNPROCESSED",
+          "argument",
+          "command",
+          "core",
+          "echo",
+          "group",
+          "option",
+          "pass_context"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_compat.py",
+        "loc": 270,
+        "test_functions": [
+          "test_ansi_re_matches_whole_sequence",
+          "test_is_jupyter_kernel_output",
+          "test_should_strip_ansi",
+          "test_strip_ansi_is_idempotent",
+          "test_strip_ansi_is_superset_of_legacy",
+          "test_strip_ansi_leaves_incomplete_sequences",
+          "test_strip_ansi_leaves_plain_text",
+          "test_strip_ansi_mixed_content",
+          "test_strip_ansi_removes_full_sequence",
+          "test_strip_ansi_stops_at_final_byte",
+          "test_term_len",
+          "test_truncate_visible"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._compat",
+          "click._textwrap"
+        ],
+        "referenced_symbols": [
+          "_ansi_re",
+          "_compat",
+          "_truncate_visible",
+          "strip_ansi",
+          "term_len"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_context.py",
+        "loc": 780,
+        "test_functions": [
+          "test_callback",
+          "test_close_before_exit",
+          "test_close_before_pop",
+          "test_context_meta",
+          "test_context_pushing",
+          "test_ensure_context_objects",
+          "test_exit_not_standalone",
+          "test_get_context_objects",
+          "test_get_context_objects_missing",
+          "test_get_context_objects_no_ensuring",
+          "test_global_context_object",
+          "test_hiding_of_unset_sentinel_in_callbacks",
+          "test_make_pass_decorator_args",
+          "test_make_pass_meta_decorator",
+          "test_make_pass_meta_decorator_doc",
+          "test_multi_enter",
+          "test_multiple_eager_callbacks",
+          "test_no_state_leaks",
+          "test_parameter_source",
+          "test_pass_obj",
+          "test_propagate_opt_prefixes",
+          "test_propagate_show_default_setting",
+          "test_with_resource",
+          "test_with_resource_exception",
+          "test_with_resource_nested_exception"
+        ],
+        "test_classes": [
+          "TestContext",
+          "TestException"
+        ],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.globals",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "Context",
+          "Group",
+          "Option",
+          "Parameter",
+          "ParameterSource",
+          "argument",
+          "command",
+          "echo",
+          "get_current_context",
+          "group",
+          "help_option",
+          "make_pass_decorator",
+          "option",
+          "pass_context",
+          "pass_meta_key",
+          "pass_obj",
+          "testing"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_custom_classes.py",
+        "loc": 112,
+        "test_functions": [
+          "test_command_context_class",
+          "test_context_formatter_class",
+          "test_context_invoke_type",
+          "test_group_command_class",
+          "test_group_group_class",
+          "test_group_group_class_self"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.formatting",
+          "click.termui"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "Context",
+          "Group",
+          "HelpFormatter",
+          "Option",
+          "argument",
+          "command",
+          "pass_context",
+          "style"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_defaults.py",
+        "loc": 548,
+        "test_functions": [
+          "test_basic_defaults",
+          "test_default_map_nargs",
+          "test_default_map_source",
+          "test_default_map_with_callable_flag_value",
+          "test_flag_default_map",
+          "test_flask_debug_env_not_stomped_by_default_flag",
+          "test_lookup_default_callable_in_default_map",
+          "test_lookup_default_override_respected",
+          "test_lookup_default_returns_hides_sentinel",
+          "test_multiple_defaults",
+          "test_multiple_flag_default",
+          "test_nargs_plus_multiple",
+          "test_parameter_source_during_eager_callback",
+          "test_parameter_source_during_paramtype_convert",
+          "test_parameter_source_on_parse_result_bypass",
+          "test_shared_param_prefers_first_default",
+          "test_unset_in_default_map"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._utils",
+          "click.core",
+          "click.decorators",
+          "click.globals",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "BOOL",
+          "Command",
+          "Context",
+          "FLOAT",
+          "INT",
+          "ParamType",
+          "ParameterSource",
+          "STRING",
+          "UNPROCESSED",
+          "UNSET",
+          "command",
+          "echo",
+          "get_current_context",
+          "group",
+          "option",
+          "pass_context"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_deprecations.py",
+        "loc": 73,
+        "test_functions": [
+          "test_attr_deprecated",
+          "test_context_protected_args_deprecated",
+          "test_isolated_filesystem_deprecated",
+          "test_unknown_attribute_raises"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.parser",
+          "click.shell_completion",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "Context",
+          "core",
+          "parser",
+          "shell_completion",
+          "utils"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_formatting.py",
+        "loc": 629,
+        "test_functions": [
+          "test_basic_functionality",
+          "test_command_write_usage_no_args",
+          "test_formatting_custom_type_metavar",
+          "test_formatting_empty_help_lines",
+          "test_formatting_usage_custom_help",
+          "test_formatting_usage_error",
+          "test_formatting_usage_error_help_hint",
+          "test_formatting_usage_error_metavar_bad_arg",
+          "test_formatting_usage_error_metavar_missing_arg",
+          "test_formatting_usage_error_nested",
+          "test_formatting_usage_error_no_help",
+          "test_formatting_with_options_metavar_empty",
+          "test_global_show_default",
+          "test_help_formatter_write_text",
+          "test_help_formatter_write_usage",
+          "test_help_formatter_write_usage_without_args_styled_prefix",
+          "test_removing_multiline_marker",
+          "test_truncating_docstring",
+          "test_truncating_docstring_no_help",
+          "test_wrap_text_visible_width",
+          "test_wrapping_long_command_name",
+          "test_wrapping_long_options_strings",
+          "test_write_usage_styled_prefix_keeps_options_on_one_line"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._compat",
+          "click.core",
+          "click.decorators",
+          "click.formatting",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Argument",
+          "Command",
+          "Context",
+          "HelpFormatter",
+          "INT",
+          "ParamType",
+          "Parameter",
+          "argument",
+          "command",
+          "echo",
+          "formatting",
+          "group",
+          "help_option",
+          "option",
+          "pass_context",
+          "strip_ansi"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_imports.py",
+        "loc": 80,
+        "test_functions": [
+          "test_light_imports"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click._compat"
+        ],
+        "referenced_symbols": [
+          "WIN"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_info_dict.py",
+        "loc": 345,
+        "test_functions": [
+          "test_argument_to_info_dict_nargs",
+          "test_command",
+          "test_command_to_info_dict_multiple_arguments",
+          "test_context",
+          "test_param_to_info_dict_deprecated_help",
+          "test_param_to_info_dict_help",
+          "test_parameter",
+          "test_paramtype_no_name"
+        ],
+        "test_classes": [
+          "TestType"
+        ],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click.core",
+          "click.decorators",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "Argument",
+          "BOOL",
+          "Choice",
+          "Command",
+          "Context",
+          "DateTime",
+          "FLOAT",
+          "File",
+          "FloatRange",
+          "Group",
+          "INT",
+          "IntRange",
+          "Option",
+          "ParamType",
+          "Path",
+          "STRING",
+          "Tuple",
+          "UNPROCESSED",
+          "UUID",
+          "argument",
+          "command",
+          "types"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_normalization.py",
+        "loc": 63,
+        "test_functions": [
+          "test_choice_normalization",
+          "test_command_normalization",
+          "test_option_normalization"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.decorators",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Choice",
+          "command",
+          "echo",
+          "group",
+          "option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_options.py",
+        "loc": 3640,
+        "test_functions": [
+          "test_aliases_for_flags",
+          "test_argument_custom_class",
+          "test_argument_sharing_param_name_warning",
+          "test_bad_defaults_for_multiple",
+          "test_bool_flag_group_competition",
+          "test_bool_flag_group_competition_with_default_map",
+          "test_bool_flag_group_competition_with_envvar",
+          "test_bool_flag_group_parameter_source",
+          "test_bool_flag_pair_default",
+          "test_bool_flag_with_type",
+          "test_boolean_envvar_bad_values",
+          "test_boolean_flag_envvar",
+          "test_callable_flag_value_default_map",
+          "test_callable_flag_value_get_default_override",
+          "test_callable_flag_value_not_instantiated",
+          "test_callable_flag_value_show_default",
+          "test_callback_validates_prompt",
+          "test_case_insensitive_choice",
+          "test_case_insensitive_choice_returned_exactly",
+          "test_choice_default_rendering",
+          "test_choice_usage_rendering",
+          "test_count_default_type_help",
+          "test_counting",
+          "test_custom_type_container_flag_value",
+          "test_custom_type_flag_value_dual_options",
+          "test_custom_type_flag_value_standalone_option",
+          "test_custom_validation",
+          "test_default_dual_option_callback",
+          "test_deprecated_empty_help_no_leading_space",
+          "test_deprecated_prompt",
+          "test_deprecated_required",
+          "test_deprecated_usage",
+          "test_deprecated_warning",
+          "test_do_not_show_default_empty_multiple",
+          "test_do_not_show_no_default",
+          "test_dual_options_custom_type_sentinel_flag_value",
+          "test_duplicate_names_warning",
+          "test_dynamic_default_help_special_method",
+          "test_dynamic_default_help_text",
+          "test_dynamic_default_help_unset",
+          "test_empty_envvar",
+          "test_envvar_container_type",
+          "test_envvar_string_flag_value",
+          "test_file_type_help_default",
+          "test_flag_auto_detection",
+          "test_flag_duplicate_names",
+          "test_flag_group_competition_duplicate_option_name",
+          "test_flag_group_competition_envvar_prefix_and_unset_default_map",
+          "test_flag_group_competition_four_flags",
+          "test_flag_group_competition_non_boolean",
+          "test_flag_group_competition_repeated_cmdline",
+          "test_flag_group_unset_vs_none_vs_explicit",
+          "test_flag_value_and_default",
+          "test_flag_value_not_stringified_for_custom_types",
+          "test_flag_value_on_option_with_zero_or_one_args",
+          "test_good_defaults_for_multiple",
+          "test_help_option_custom_names_and_class",
+          "test_help_spec",
+          "test_hide_false_default_boolean_flag_value",
+          "test_intrange_default_help_text",
+          "test_invalid_flag_combinations",
+          "test_invalid_flag_definition",
+          "test_invalid_nargs",
+          "test_invalid_option",
+          "test_legacy_options",
+          "test_missing_choice",
+          "test_missing_envvar",
+          "test_missing_envvar_sequence",
+          "test_missing_required_flag",
+          "test_multiple_default_composite_type",
+          "test_multiple_default_help",
+          "test_multiple_default_type",
+          "test_multiple_envvar",
+          "test_multiple_option_with_optional_value",
+          "test_multiple_required",
+          "test_nargs_envvar",
+          "test_nargs_tup_composite_mult",
+          "test_non_flag_with_non_negatable_default",
+          "test_option_custom_class",
+          "test_option_custom_class_can_override_type_cast_value_and_never_sees_unset",
+          "test_option_custom_class_reusable",
+          "test_option_help_preserve_paragraphs",
+          "test_option_names",
+          "test_option_with_optional_value",
+          "test_options_sharing_name_no_warning",
+          "test_parse_multiple_default_composite_type",
+          "test_prefixes",
+          "test_required_option",
+          "test_show_default_boolean_flag_name",
+          "test_show_default_container_defaults",
+          "test_show_default_default_map",
+          "test_show_default_precedence",
+          "test_show_default_string",
+          "test_show_default_with_empty_string",
+          "test_show_envvar",
+          "test_show_envvar_auto_prefix",
+          "test_show_envvar_auto_prefix_dash_in_command",
+          "test_show_envvar_empty",
+          "test_show_true_default_boolean_flag_value",
+          "test_string_show_default_shows_custom_string_in_prompt",
+          "test_suggest_possible_options",
+          "test_toupper_envvar_prefix",
+          "test_type_from_default_container",
+          "test_type_from_flag_value",
+          "test_unknown_options",
+          "test_winstyle_options"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._utils",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Argument",
+          "BOOL",
+          "BadParameter",
+          "Choice",
+          "CliRunner",
+          "Command",
+          "Context",
+          "File",
+          "INT",
+          "IntRange",
+          "MissingParameter",
+          "Option",
+          "ParamType",
+          "Path",
+          "STRING",
+          "Tuple",
+          "UNPROCESSED",
+          "UNSET",
+          "argument",
+          "command",
+          "echo",
+          "group",
+          "help_option",
+          "option",
+          "pass_context",
+          "secho"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_parser.py",
+        "loc": 32,
+        "test_functions": [
+          "test_parser_collects_prefixes",
+          "test_parser_default_prefixes",
+          "test_split_arg_string"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.parser",
+          "click.shell_completion"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "Context",
+          "Option",
+          "_OptionParser",
+          "split_arg_string"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_shell_completion.py",
+        "loc": 617,
+        "test_functions": [
+          "test_absolute_path",
+          "test_add_completion_class",
+          "test_add_completion_class_decorator",
+          "test_add_completion_class_with_name",
+          "test_add_different_name",
+          "test_argument_default",
+          "test_argument_nargs",
+          "test_argument_order",
+          "test_chained",
+          "test_choice_case_sensitive",
+          "test_choice_conflicting_prefix",
+          "test_choice_special_characters",
+          "test_command",
+          "test_completion_item_data",
+          "test_context_settings",
+          "test_double_dash",
+          "test_files_closed",
+          "test_fish_format_completion_escapes_help",
+          "test_flag_option_with_nargs_option",
+          "test_full_complete",
+          "test_full_source",
+          "test_full_source_powershell",
+          "test_group",
+          "test_group_command_same_option",
+          "test_help_option",
+          "test_hidden",
+          "test_nested_group",
+          "test_option_count",
+          "test_option_custom",
+          "test_option_flag",
+          "test_option_multiple",
+          "test_option_nargs",
+          "test_option_optional",
+          "test_path_types",
+          "test_powershell_format_completion_escapes_help",
+          "test_source_uses_lf_line_endings",
+          "test_type_choice",
+          "test_zsh_full_complete_with_colons"
+        ],
+        "test_classes": [],
+        "fixtures": [
+          "_patch_for_completion",
+          "_restore_available_shells",
+          "test_add_completion_class",
+          "test_add_completion_class_decorator",
+          "test_add_completion_class_with_name",
+          "test_context_settings",
+          "test_full_complete",
+          "test_full_source",
+          "test_zsh_full_complete_with_colons"
+        ],
+        "markers_used": [
+          "filterwarnings",
+          "parametrize",
+          "usefixtures"
+        ],
+        "referenced_modules": [
+          "click.core",
+          "click.decorators",
+          "click.shell_completion",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "Argument",
+          "Choice",
+          "Command",
+          "CompletionItem",
+          "File",
+          "FishComplete",
+          "Group",
+          "Option",
+          "Path",
+          "PowerShellComplete",
+          "ShellComplete",
+          "add_completion_class",
+          "group",
+          "option",
+          "pass_context",
+          "shell_complete",
+          "shell_completion"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_stream_lifecycle.py",
+        "loc": 551,
+        "test_functions": [
+          "test_bytesiocopy_flush_propagates",
+          "test_bytesiocopy_writes_to_both",
+          "test_exception_does_not_corrupt_next_invoke",
+          "test_getvalue_after_isolation_exit",
+          "test_invoke_with_logger_and_prompt",
+          "test_invoke_with_logger_warning",
+          "test_invoke_with_stream_handler_on_stderr",
+          "test_invoke_with_thread_pool",
+          "test_invoke_with_thread_pool_and_exit",
+          "test_invoke_with_threads_writing_to_streams",
+          "test_logging_with_cli_log_level",
+          "test_mixed_output_order_preserved",
+          "test_mixer_buffers_survive_wrapper_gc",
+          "test_multiple_wrappers_same_buffer",
+          "test_no_streammixer_del",
+          "test_output_isolation_across_invokes",
+          "test_sequential_invokes_with_logging",
+          "test_sequential_threaded_invokes",
+          "test_stderr_isolation_across_invokes",
+          "test_stress_gc_between_invocations",
+          "test_stress_logging_sequential_invocations",
+          "test_stress_thread_pool_with_exit",
+          "test_sys_streams_restored_after_exception",
+          "test_sys_streams_restored_after_invoke",
+          "test_wrapper_close_does_not_close_underlying_buffer",
+          "test_wrapper_del_does_not_close_underlying_buffer",
+          "test_wrapper_preserves_name_and_mode"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize",
+          "stress"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.decorators",
+          "click.testing",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "BytesIOCopy",
+          "CliRunner",
+          "StreamMixer",
+          "_NamedTextIOWrapper",
+          "argument",
+          "command",
+          "echo",
+          "option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_termui.py",
+        "loc": 1972,
+        "test_functions": [
+          "test_choices_list_in_prompt",
+          "test_confirmation_prompt",
+          "test_echo_via_pager_real_pager_handles_ansi",
+          "test_echo_via_pager_streams_each_write",
+          "test_echo_via_pager_tty_pager_missing",
+          "test_edit",
+          "test_edit_pathlib",
+          "test_editor_env_passed_through",
+          "test_editor_failure_exception",
+          "test_editor_nonexistent_exception",
+          "test_editor_path_normalization",
+          "test_editor_unclosed_quote",
+          "test_editor_windows_path_normalization",
+          "test_false_show_default_cause_no_default_display_in_prompt",
+          "test_fast_edit",
+          "test_file_prompt_default_format",
+          "test_flag_value_prompt",
+          "test_get_pager_file_close_does_not_close_borrowed_stream",
+          "test_get_pager_file_flushes_stream_on_exception",
+          "test_get_pager_file_missing_pager_keeps_borrowed_stream_open",
+          "test_get_pager_file_nullpager_keeps_stringio_stream",
+          "test_get_pager_file_nullpager_wraps_textio_stream",
+          "test_get_pager_file_pager_missing_binary_falls_back",
+          "test_get_pager_file_pager_unset_falls_back_when_no_default",
+          "test_get_pager_file_with_real_pager_binary_stream",
+          "test_getchar_special_key_windows",
+          "test_getchar_windows",
+          "test_getchar_windows_exceptions",
+          "test_hide_input_confirmation_prompt_mismatch_unaffected",
+          "test_hide_input_error_message",
+          "test_hide_input_value_never_leaks_when_err_true",
+          "test_pager_shlex_split",
+          "test_pipepager_less_detection_case_insensitive_on_windows",
+          "test_pipepager_less_detection_matches_stem",
+          "test_pipepager_less_raw_mode_detection",
+          "test_progress_bar_update_min_steps",
+          "test_progressbar_eta",
+          "test_progressbar_format_bar",
+          "test_progressbar_format_eta",
+          "test_progressbar_format_pos",
+          "test_progressbar_format_progress_line",
+          "test_progressbar_format_progress_line_with_show_func",
+          "test_progressbar_hidden_manual",
+          "test_progressbar_init_exceptions",
+          "test_progressbar_is_iterator",
+          "test_progressbar_item_show_func",
+          "test_progressbar_iter_outside_with_exceptions",
+          "test_progressbar_lands_on_final_position",
+          "test_progressbar_length_hint",
+          "test_progressbar_no_tty",
+          "test_progressbar_strip_regression",
+          "test_progressbar_time_per_iteration",
+          "test_progressbar_update",
+          "test_progressbar_update_with_item_show_func",
+          "test_progressbar_yields_all_items",
+          "test_prompt_and_confirm_ansi_respects_color",
+          "test_prompt_required_false",
+          "test_prompt_required_with_required",
+          "test_secho",
+          "test_secho_non_text",
+          "test_string_show_default_in_prompt",
+          "test_tempfile_pager_accepts_text",
+          "test_tempfile_pager_closes_file_before_unlink",
+          "test_tempfile_pager_handles_ansi",
+          "test_tempfile_pager_passes_pager_params"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize",
+          "skipif"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._utils",
+          "click.decorators",
+          "click.exceptions",
+          "click.termui",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "BadParameter",
+          "Choice",
+          "ClickException",
+          "Editor",
+          "File",
+          "INT",
+          "IntRange",
+          "MissingParameter",
+          "ParamType",
+          "UNSET",
+          "WIN",
+          "_termui_impl",
+          "command",
+          "confirm",
+          "echo",
+          "echo_via_pager",
+          "edit",
+          "get_pager_file",
+          "getchar",
+          "option",
+          "progressbar",
+          "prompt",
+          "secho",
+          "style",
+          "termui"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_testing.py",
+        "loc": 838,
+        "test_functions": [
+          "test_args",
+          "test_capture_fd_faulthandler",
+          "test_capture_fd_logging_handler",
+          "test_capture_fd_nesting",
+          "test_capture_fd_os_write",
+          "test_capture_fd_stale_reference",
+          "test_capture_fd_stderr_separation",
+          "test_capture_fd_windows_error",
+          "test_capture_invalid_mode",
+          "test_capture_pytest_matrix",
+          "test_capture_sys_fileno_raises",
+          "test_catch_exceptions",
+          "test_catch_exceptions_cli_runner",
+          "test_command_standalone_mode_returns_value",
+          "test_echo_stdin_prompts",
+          "test_echo_stdin_stream",
+          "test_env",
+          "test_exit_code_and_output_from_sys_exit",
+          "test_file_stdin_attrs",
+          "test_getchar",
+          "test_hidden_prompt",
+          "test_isolated_runner",
+          "test_isolated_runner_custom_tempdir",
+          "test_isolation_flushes_unflushed_stderr",
+          "test_isolation_stderr_errors",
+          "test_multiple_prompts",
+          "test_pdb_explicit_streams_honored",
+          "test_pdb_init_restored_after_invoke",
+          "test_pdb_uses_real_streams",
+          "test_prompt",
+          "test_prompts",
+          "test_python_input",
+          "test_runner",
+          "test_runner_with_stream",
+          "test_setting_prog_name_in_extra",
+          "test_stderr",
+          "test_tempdir_isolation_is_thread_safe",
+          "test_tempdir_replacement_pattern",
+          "test_with_color",
+          "test_with_color_but_pause_not_blocking",
+          "test_with_color_errors",
+          "test_with_echo_via_pager"
+        ],
+        "test_classes": [],
+        "fixtures": [
+          "test_capture_pytest_matrix"
+        ],
+        "markers_used": [
+          "filterwarnings",
+          "parametrize",
+          "skipif"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.decorators",
+          "click.exceptions",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "CliRunner",
+          "ClickException",
+          "File",
+          "Path",
+          "_get_binary_stream",
+          "argument",
+          "command",
+          "echo",
+          "echo_via_pager",
+          "getchar",
+          "option",
+          "pass_context",
+          "pause",
+          "secho",
+          "style"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_exceptions/__init__.py",
+        "loc": 0,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click.exceptions"
+        ],
+        "referenced_symbols": [],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_exceptions/test_FileError.py",
+        "loc": 6,
+        "test_functions": [
+          "test_file_error_surrogates"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.exceptions"
+        ],
+        "referenced_symbols": [
+          "FileError"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/__init__.py",
+        "loc": 0,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click.types"
+        ],
+        "referenced_symbols": [],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/test_Choice.py",
+        "loc": 7,
+        "test_functions": [
+          "test_choice_get_invalid_choice_message"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "Choice"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/test_File.py",
+        "loc": 32,
+        "test_functions": [
+          "test_file_surrogates"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.exceptions",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "BadParameter",
+          "File"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/test_FloatRange.py",
+        "loc": 42,
+        "test_functions": [
+          "test_float_range_no_clamp_open",
+          "test_range",
+          "test_range_fail"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.exceptions",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "BadParameter",
+          "FloatRange"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/test_FuncParamType.py",
+        "loc": 22,
+        "test_functions": [
+          "test_func_param_type_uses_value_error_message"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.exceptions",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "BadParameter",
+          "types"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/test_IntRange.py",
+        "loc": 38,
+        "test_functions": [
+          "test_range",
+          "test_range_fail"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.exceptions",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "BadParameter",
+          "IntRange"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/test_ParamType.py",
+        "loc": 24,
+        "test_functions": [
+          "test_param_type_input_parameter_defaults_at_runtime",
+          "test_param_type_subclass_omitting_input_parameter"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "ParamType"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/test_Path.py",
+        "loc": 190,
+        "test_functions": [
+          "test_invalid_path_with_esc_sequence",
+          "test_path_converted_type_parameter_at_runtime",
+          "test_path_dash_no_byteswarning",
+          "test_path_resolve_symlink",
+          "test_path_surrogates",
+          "test_path_type"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize",
+          "skipif"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.exceptions",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "Argument",
+          "BadParameter",
+          "Command",
+          "Context",
+          "Path"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_types/test_convert_type.py",
+        "loc": 96,
+        "test_functions": [
+          "test_convert_type_from_container_default",
+          "test_explicit_container_type_splits_string",
+          "test_explicit_dict_type_rejects_string",
+          "test_type_inferred_from_default",
+          "test_type_inferred_from_nested_sequence_default"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.exceptions",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "BOOL",
+          "BadParameter",
+          "FLOAT",
+          "INT",
+          "STRING",
+          "Tuple",
+          "types"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/__init__.py",
+        "loc": 0,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click.utils"
+        ],
+        "referenced_symbols": [],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_KeepOpenFile.py",
+        "loc": 10,
+        "test_functions": [
+          "test_iter_keepopenfile"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "utils"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_LazyFile.py",
+        "loc": 11,
+        "test_functions": [
+          "test_iter_lazyfile"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "utils"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test__detect_program_name.py",
+        "loc": 27,
+        "test_functions": [
+          "test_detect_program_name"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "utils"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test__expand_args.py",
+        "loc": 17,
+        "test_functions": [
+          "test_expand_args"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "utils"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_confirm.py",
+        "loc": 49,
+        "test_functions": [
+          "test_confirm_repeat",
+          "test_no",
+          "test_prompts"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.termui",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "Option",
+          "command",
+          "confirm",
+          "echo"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_echo.py",
+        "loc": 168,
+        "test_functions": [
+          "test_echo",
+          "test_echo_color_flag",
+          "test_echo_custom_file",
+          "test_echo_no_streams",
+          "test_echo_with_capsys",
+          "test_echo_writing_to_standard_error"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "skipif"
+        ],
+        "referenced_modules": [
+          "click._compat",
+          "click._termui_impl",
+          "click.decorators",
+          "click.termui",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "WIN",
+          "_compat",
+          "command",
+          "confirm",
+          "echo",
+          "pause",
+          "prompt",
+          "style",
+          "termui"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_echo_via_pager.py",
+        "loc": 259,
+        "test_functions": [
+          "test_echo_via_pager",
+          "test_echo_via_pager_yields_before_exception",
+          "test_stress_echo_via_pager_exception_cleanup"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize",
+          "skipif",
+          "stress"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._compat",
+          "click.termui",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "WIN",
+          "_termui_impl",
+          "echo",
+          "echo_via_pager"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_format_filename.py",
+        "loc": 9,
+        "test_functions": [
+          "test_filename_formatting"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "format_filename"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_make_default_short_help.py",
+        "loc": 63,
+        "test_functions": [
+          "test_make_default_short_help"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "utils"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_open_file.py",
+        "loc": 117,
+        "test_functions": [
+          "test_open_file",
+          "test_open_file_atomic_permissions_existing_file",
+          "test_open_file_atomic_permissions_new_file",
+          "test_open_file_ignore_errors_stdin",
+          "test_open_file_ignore_invalid_utf8",
+          "test_open_file_ignore_no_encoding",
+          "test_open_file_pathlib_dash",
+          "test_open_file_respects_ignore"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize",
+          "skipif"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._compat",
+          "click.decorators",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Path",
+          "WIN",
+          "argument",
+          "command",
+          "echo",
+          "open_file"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_prompt.py",
+        "loc": 97,
+        "test_functions": [
+          "test_full_prompt_passed_to_readline",
+          "test_prompt_cast_default",
+          "test_prompt_default_round_trips_through_type",
+          "test_prompt_default_validated_by_type",
+          "test_prompts_abort",
+          "test_prompts_eof"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize",
+          "skipif"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._compat",
+          "click.decorators",
+          "click.exceptions",
+          "click.termui",
+          "click.types",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Abort",
+          "IntRange",
+          "ParamType",
+          "WIN",
+          "command",
+          "confirm",
+          "echo",
+          "prompt"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_sentinel.py",
+        "loc": 97,
+        "test_functions": [
+          "test_parameter_duplication",
+          "test_sentinel_duplication_preserves_identity",
+          "test_unset_sentinel"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click._utils",
+          "click.core",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Option",
+          "Sentinel",
+          "UNSET"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/test_utils/test_style.py",
+        "loc": 164,
+        "test_functions": [
+          "test_styling",
+          "test_styling_invalid_color",
+          "test_unstyle_exception_message",
+          "test_unstyle_other_ansi"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [
+          "parametrize"
+        ],
+        "referenced_modules": [
+          "click",
+          "click.exceptions",
+          "click.termui",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "ClickException",
+          "style",
+          "unstyle"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_aliased_group.py",
+        "loc": 46,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "Context",
+          "Group",
+          "command"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_confirmation_option.py",
+        "loc": 14,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "command",
+          "confirmation_option",
+          "echo"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_edit.py",
+        "loc": 10,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.termui"
+        ],
+        "referenced_symbols": [
+          "edit"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_group_kw_options.py",
+        "loc": 11,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators"
+        ],
+        "referenced_symbols": [
+          "Group",
+          "group"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_help_option.py",
+        "loc": 13,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "command",
+          "echo",
+          "help_option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_options.py",
+        "loc": 16,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "argument",
+          "command",
+          "echo",
+          "option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_password_option.py",
+        "loc": 14,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "command",
+          "echo",
+          "password_option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_path.py",
+        "loc": 34,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.termui",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "ParamType",
+          "Path",
+          "prompt"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_progressbar.py",
+        "loc": 24,
+        "test_functions": [
+          "test_generic_on_iterable",
+          "test_length_is_int"
+        ],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click._termui_impl",
+          "click.termui"
+        ],
+        "referenced_symbols": [
+          "ProgressBar",
+          "progressbar"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_prompt.py",
+        "loc": 50,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.termui",
+          "click.types"
+        ],
+        "referenced_symbols": [
+          "Context",
+          "INT",
+          "IntRange",
+          "ParamType",
+          "Parameter",
+          "prompt"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_simple_example.py",
+        "loc": 17,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "command",
+          "echo",
+          "option"
+        ],
+        "parse_error": null
+      },
+      {
+        "file_path": "tests/typing/typing_version_option.py",
+        "loc": 16,
+        "test_functions": [],
+        "test_classes": [],
+        "fixtures": [],
+        "markers_used": [],
+        "referenced_modules": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.utils"
+        ],
+        "referenced_symbols": [
+          "Command",
+          "command",
+          "echo",
+          "version_option"
+        ],
+        "parse_error": null
+      }
+    ]
+  }
+}
