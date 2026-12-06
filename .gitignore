@@ -32,3 +32,6 @@ logs/*.jsonl
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local macOS iCloud nosync git directory
+.git.nosync/
